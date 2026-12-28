@@ -23,11 +23,15 @@ Styles: classic, Christmas, party, Halloween, sunglasses, headphones, a photo of
 
 ## Install
 
-1. Install the Visual Studio Build Tools with C++ and run `build.cmd`. It creates `bin\claudinho.exe` and runs the self-test. When rebuilding, exit Claudinho first.
+1. Download the zip from [Releases](https://github.com/vzsxytsxs/claudinho/releases/latest) and extract it to a folder of your choice. The exe isn't signed, so Windows may warn you the first time.
 2. Merge `hooks.json` into `%USERPROFILE%\.claude\settings.json`, keeping any hooks you already have. Replace `C:/path/to/claudinho` with your folder.
 3. Open `bin\claudinho.exe`.
 
 The hook tells the program what happened and exits in about 10 ms. If Claudinho is closed, it exits right away, so Claude never waits. Nothing is sent over the network.
+
+## Build
+
+Install the Visual Studio Build Tools with C++ and run `build.cmd`. It creates `bin\claudinho.exe` and runs the self-test. When rebuilding, exit Claudinho first.
 
 ## Limits
 
