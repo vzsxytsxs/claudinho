@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "PermissionRequest": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "Elicitation": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "ElicitationResult": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "PreToolUse": [{ "matcher": "mcp__.*__(wrap_up|start_session|request_access|request_directory|show_widget)", "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "PostToolBatch": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "SubagentStop": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "Interrupt": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "Stop": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "UserPromptSubmit": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }],
+    "SessionEnd": [{ "hooks": [{ "type": "command", "command": "C:/path/to/claudinho/bin/claudinho.exe", "args": ["--hook"], "timeout": 5 }] }]
+  }
+}
